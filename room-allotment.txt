@@ -1,0 +1,7 @@
+HOSTEL ROOM ALLOTMENT FEATURE
+
+1. Students can view available hostel rooms.
+2. Students can apply for room allotment.
+3. Students can select their preferred room.
+4. Admin can approve or reject applications.
+5. Students can check their allotment status.
